@@ -3,11 +3,11 @@
   "app_id": "cc-drama-player",
   "platforms": {
     "windows": {
-      "minimum_version": "1.6.0",
-      "latest_version": "1.6.0",
+      "minimum_version": "1.6.1",
+      "latest_version": "1.6.1",
       "disabled": false,
       "download_url": "https://cc-drama-updates.lovelyseed11.chatgpt.site/",
-      "notes": "新增联网版本检查与强制更新。安装包暂未公开下载，请向软件提供者获取。"
+      "notes": "正在进行即时停用测试，测试结束后恢复1.6.0。"
     },
     "android": {
       "minimum_version": "1.6.0",
